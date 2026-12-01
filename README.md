@@ -114,14 +114,18 @@ To guarantee safety as an uncompromising requirement, the CBF condition is treat
 
 The quadratic program is solved at each time step:
 
-$$u^*, \delta^* = \arg\min_{u, \delta} \frac{1}{2}(u - u_{\text{nom}})^2 + p \delta^2$$
+```math
+u^{*}, \delta^{*} = \arg\min_{u, \delta} \frac{1}{2}(u - u_{\text{nom}})^2 + p \delta^2
+```
 
-$$\begin{aligned}
+```math
+\begin{aligned}
 \text{s.t.} \quad & L_f h(x) + L_g h(x)u \ge -\gamma h(x) && \text{(Hard Safety Constraint)} \\
 & L_f V(x) + L_g V(x)u \le -c V(x) + \delta && \text{(Soft Tracking Constraint)} \\
 & u_{\min} \le u \le u_{\max} && \text{(Actuator Limits)} \\
 & \delta \ge 0
-\end{aligned}$$
+\end{aligned}
+```
 
 Under nominal conditions, a large slack penalty $p$ drives $\delta^* \to 0$, enabling asymptotic speed tracking while maintaining headway. When an abrupt disturbance occurs and safe deceleration conflicts with the target cruising speed, the QP relaxes the CLF constraint by increasing $\delta > 0$, prioritizing the safety barrier condition and decelerating the vehicle safely.
 
