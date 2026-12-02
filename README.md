@@ -104,9 +104,9 @@ $$
 u_{min} \leq u \leq u_{max}
 $$
 
-When a slower vehicle cuts in front of the egov ehicle, the relative distance D drops abruptly, such that h(x) becomes highly negative. The zeroing CBF conditions stipulates that the vehicle cannot approach the safety boundary too fast, demanding an impossible amountof instantaneous braking force to satisfy the constraint. 
+When a slower vehicle cuts in front of the ego vehicle, the relative distance D drops abruptly, such that h(x) becomes highly negative. The zeroing CBF conditions stipulates that the vehicle cannot approach the safety boundary too fast, demanding an impossible amount of instantaneous braking force to satisfy the constraint. 
 
-As a result, the et of admissible inputs that satisfy botht he safety barrier and actuator bounds becomes empty. Standard optimsiation sovlers would crash with an infeasibility error. 
+As a result, the admissible inputs that satisfy both the safety barrier and actuator bounds becomes empty. Standard optimisation solvers would crash with an infeasiblity error. 
 
 ## The CLF-CBF-QP Formulation
 
