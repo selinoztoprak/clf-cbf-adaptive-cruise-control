@@ -131,7 +131,7 @@ Under nominal conditions, a large slack penalty $p$ drives $\delta^* \to 0$, ena
 
 ## Simulation Results 
 
-The benchamark script run_simulation.py coapres two closed-loop scenarios:
+The benchmark script run_simulation.py simulates two closed-loop scenarios:
 
 1. **Unshielded Cruise Control:** The nominal controller is blind to the distance of the lead car and fails to react to the sudden cut-in, eventually crossing the $D = 0$ threshold and crashing. 
 
